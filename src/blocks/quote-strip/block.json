@@ -1,0 +1,30 @@
+{
+  "apiVersion": 2,
+  "name": "full-width-text-blocks/quote-strip",
+  "title": "Quote Strip",
+  "category": "design",
+  "icon": "format-quote",
+  "description": "Single-line quote strip with attribution.",
+  "textdomain": "full-width-text-blocks",
+  "attributes": {
+    "quote": {
+      "type": "string",
+      "source": "html",
+      "selector": ".fw-quote-strip__quote",
+      "default": "This is a memorable quote"
+    },
+    "attribution": {
+      "type": "string",
+      "source": "html",
+      "selector": ".fw-quote-strip__cite",
+      "default": "Author Name"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "editorStyle": "file:./style.css",
+  "viewScript": "file:../../view.js"
+}

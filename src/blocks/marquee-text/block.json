@@ -1,0 +1,28 @@
+{
+  "apiVersion": 2,
+  "name": "full-width-text-blocks/marquee-text",
+  "title": "Marquee Text",
+  "category": "design",
+  "icon": "megaphone",
+  "description": "Scrolling marquee text with adjustable speed.",
+  "textdomain": "full-width-text-blocks",
+  "attributes": {
+    "content": {
+      "type": "string",
+      "source": "html",
+      "selector": ".fw-marquee__track",
+      "default": "Scrolling marquee text"
+    },
+    "speed": {
+      "type": "number",
+      "default": 12
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "editorStyle": "file:./style.css",
+  "viewScript": "file:../../view.js"
+}

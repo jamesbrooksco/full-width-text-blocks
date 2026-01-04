@@ -1,0 +1,28 @@
+{
+  "apiVersion": 2,
+  "name": "full-width-text-blocks/headline-banner",
+  "title": "Headline Banner",
+  "category": "design",
+  "icon": "editor-textcolor",
+  "description": "Large bold headline that scales to fill width with a background color.",
+  "textdomain": "full-width-text-blocks",
+  "attributes": {
+    "content": {
+      "type": "string",
+      "source": "html",
+      "selector": ".fw-headline-banner__text",
+      "default": "Headline Banner"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#f0e8da"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "editorStyle": "file:./style.css",
+  "viewScript": "file:../../view.js"
+}

@@ -1,0 +1,24 @@
+{
+  "apiVersion": 2,
+  "name": "full-width-text-blocks/accent-title",
+  "title": "Accent Title",
+  "category": "design",
+  "icon": "editor-bold",
+  "description": "Title with a decorative underline accent.",
+  "textdomain": "full-width-text-blocks",
+  "attributes": {
+    "content": {
+      "type": "string",
+      "source": "html",
+      "selector": ".fw-accent-title__text",
+      "default": "Accent Title"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "editorStyle": "file:./style.css",
+  "viewScript": "file:../../view.js"
+}

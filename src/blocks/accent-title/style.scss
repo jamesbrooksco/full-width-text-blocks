@@ -1,0 +1,26 @@
+@use "../../styles/variables" as *;
+
+.wp-block-full-width-text-blocks-accent-title {
+	padding: clamp(0.75rem, 2vw, 2rem);
+	overflow: hidden;
+}
+
+.wp-block-full-width-text-blocks-accent-title .fw-accent-title__text {
+	font-size: $fw-font-xl;
+	font-weight: 700;
+	letter-spacing: -0.015em;
+	white-space: nowrap;
+	display: inline-block;
+	position: relative;
+	transform-origin: left center;
+}
+
+.wp-block-full-width-text-blocks-accent-title .fw-accent-title__text::after {
+	content: '';
+	position: absolute;
+	left: 0;
+	bottom: -0.15em;
+	width: 100%;
+	height: $fw-underline-thickness;
+	background: currentColor;
+}
